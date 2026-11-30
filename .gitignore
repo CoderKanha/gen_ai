@@ -4,3 +4,6 @@
 # Other folders
 /gen_ai_course/
 /.vscode/
+/.venv/
+
+.env
