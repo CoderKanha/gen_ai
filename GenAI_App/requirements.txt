@@ -1,0 +1,8 @@
+langchain
+python-dotenv
+ipykernel
+langchain-community
+pypdf
+pdfplumber
+langchain-text-splitters
+beautifulsoup4
