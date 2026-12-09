@@ -1,9 +1,9 @@
 # Virtual environment
-/NLP/text-vectorization/.venv/
+.venv
 
 # Other folders
 /gen_ai_course/
 /.vscode/
-/.venv/
+/.idea/
 
 .env
