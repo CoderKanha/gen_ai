@@ -6,3 +6,12 @@ pypdf
 pdfplumber
 langchain-text-splitters
 beautifulsoup4
+langchain_experimental
+langchain-google-genai
+unstructured
+lxml
+markdown
+sentence-transformers
+langchain-huggingface
+langchain_chroma
+faiss-cpu
