@@ -13,5 +13,7 @@ lxml
 markdown
 sentence-transformers
 langchain-huggingface
+langchain-ollama
 langchain_chroma
 faiss-cpu
+wikipedia
