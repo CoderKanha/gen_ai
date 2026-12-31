@@ -17,3 +17,5 @@ langchain-ollama
 langchain_chroma
 faiss-cpu
 wikipedia
+youtube_transcript_api
+streamlit
