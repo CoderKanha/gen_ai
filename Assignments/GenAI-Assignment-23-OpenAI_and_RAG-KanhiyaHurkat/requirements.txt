@@ -1,0 +1,8 @@
+faiss-cpu
+wikipedia
+youtube_transcript_api
+langchain-text-splitters
+langchain
+python-dotenv
+ipykernel
+langchain-community
